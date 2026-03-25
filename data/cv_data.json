@@ -1,0 +1,143 @@
+{
+  "name": "Nguyen Trong Thang",
+  "title": "Backend | Frontend Developer",
+  "contact": {
+    "phone": "0358045997",
+    "email": "shaynenguyen9@gmail.com",
+    "website": "https://thangnt.vercel.app",
+    "location": "Hanoi, Vietnam"
+  },
+  "objective": "Long term goal: Fullstack developer",
+  "education": [
+    {
+      "school": "Aptech Vietnam",
+      "degree": "ADSE (Aptech Certified Computer Professional)",
+      "start": "2022",
+      "end": "2024"
+    }
+  ],
+  "work_experience": [
+    {
+      "company": "Behemoth co.ltd",
+      "role": "Backend & Frontend Developer",
+      "start": "8/2022",
+      "end": "Now",
+      "description": "I wear multiple hats as a developer, driving impact across both backend and frontend architectures."
+    }
+  ],
+  "skills": [
+    {
+      "category": "Language",
+      "content": "Ruby, Golang, PHP, Python, MQL5, Typescript, Javascript, SQL"
+    },
+    {
+      "category": "Data & Streaming",
+      "content": "PostgreSql, MySql, MongoDB, Redis, ClickHouse, DynamoDB, Apache Airflow, MQTT, Apache Spark"
+    },
+    {
+      "category": "Framework",
+      "content": "Ruby on Rails, Gin, Fiber, FastAPI, Vuejs, Flutter, React, NextJs, Tailwind CSS, Pydantic, Celery, Scrapy, Selenium, Playwright, NumPy, Pandas, gRPC, GraphQL, WebSocket"
+    },
+    {
+      "category": "Infrastructure",
+      "content": "Docker, Kubernetes, RackSpace, Helm Chart, Linux, GCP, AWS"
+    },
+    {
+      "category": "Tool & Workflow",
+      "content": "Git, GitHub, Linear, VS Code, Claude Code, Make"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Mei-wa",
+      "role": "BE & FE Developer",
+      "start": "12/2025",
+      "end": "Now",
+      "description": "A social welfare management platform designed to support elderly and disabled individuals within the community efficiently and transparently (Ruby on Rails, React)"
+    },
+    {
+      "name": "Bottos",
+      "role": "BE & FE Developer - Golang, Vuejs, Line",
+      "start": "12/2025",
+      "end": "Now",
+      "description": "A LINE LIFF-powered web app that lets customers book seats, check in, and access co-working café services directly within LINE chat"
+    },
+    {
+      "name": "Smart Invoice",
+      "role": "BE & FE Developer - Ruby on Rails, React",
+      "start": "09/2025",
+      "end": "Now",
+      "description": "An electronic invoicing management platform that enables businesses to create, store, and track invoices online quickly, accurately, and in compliance with regulations"
+    },
+    {
+      "name": "AI FinanceHub",
+      "role": "BE & FE Developer - Pydantic, Celery, Scrapy, Selenium, Playwright, NumPy, Pandas, Celery, React, Nextjs, Apache Airflow, Apache Spark",
+      "start": "06/2025",
+      "end": "Now",
+      "description": "Intelligent trading tool that unifies symbol mapping across brokers, streamlining trading workflow with AI-powered automation"
+    },
+    {
+      "name": "Yobimori",
+      "role": "BE, FE, Devops - AWS, Golang, React",
+      "start": "07/2025",
+      "end": "Now",
+      "description": "A mutual aid service that protects precious lives and families from marine accidents"
+    },
+    {
+      "name": "Vibico System",
+      "role": "BE & FE Developer - Golang, Vuejs, rGPC",
+      "start": "01/2025",
+      "end": "Now",
+      "description": "A premier website dedicated to organizing professional billiards tournaments"
+    },
+    {
+      "name": "Redaiku",
+      "role": "BE & FE Developer - Golang, Vuejs, Flutter",
+      "start": "07/2024",
+      "end": "04/2025",
+      "description": "This is a side job matching service specialized for the construction industry that connects workers looking for work with clients looking for laborers"
+    },
+    {
+      "name": "Tence",
+      "role": "BE & FE Developer - Ruby on Rails, Vuejs",
+      "start": "05/2023",
+      "end": "02/2026",
+      "description": "Tence is a high performance data processing system designed for fire protection management"
+    },
+    {
+      "name": "Eco Crawler",
+      "role": "BE Developer - Python - Scrapy, Playwright, Selenium",
+      "start": "12/2023",
+      "end": "04/2024",
+      "description": "Crawl trading data from domestic and foreign news sites"
+    },
+    {
+      "name": "Posiwill",
+      "role": "BE & FE Developer - PHP Laravel, Vuejs",
+      "start": "05/2023",
+      "end": "11/2023",
+      "description": "A administration page, an important part of a website system developed towards microservices"
+    },
+    {
+      "name": "All In One",
+      "role": "BE & FE Developer - Ruby on Rails, Vuejs, Flutter",
+      "start": "08/2023",
+      "end": "12/2023",
+      "description": "Management website, developed according to the Jira Atlassian model. Thirst party service: Slack api, github api. Crawling data from Jira"
+    },
+    {
+      "name": "SongPhuongFood",
+      "role": "BE & FE Developer - PHP",
+      "start": "08/2023",
+      "end": "10/2023",
+      "description": "Ecommerce web site, the website is built using pure PHP and Soft UI Dashboard PRO"
+    },
+    {
+      "name": "UnicornCart",
+      "role": "BE Developer - Ruby on Rails, Vuejs, Nuxt",
+      "start": "08/2022",
+      "end": "06/2023",
+      "description": "UnicornCart is a comprehensive order management platform with a landing page feature. Users can create multiple domains for different customers and manage product listings on each landing page. The platform also supports various shipping carriers, product restocking, and multiple payment gateways including PayJP, PayPal, and GMO."
+    }
+  ]
+}
