@@ -28,7 +28,7 @@
   "skills": [
     {
       "category": "Language",
-      "content": "Ruby, Golang, PHP, Python, MQL5, Typescript, Javascript, SQL"
+      "content": "Ruby, Golang, PHP, Python, MQL5, Typescript, Javascript, SQL, C#"
     },
     {
       "category": "Data & Streaming",
@@ -71,14 +71,14 @@
     },
     {
       "name": "AI FinanceHub",
-      "role": "BE & FE Developer - Pydantic, Celery, Scrapy, Selenium, Playwright, NumPy, Pandas, Celery, React, Nextjs, Apache Airflow, Apache Spark",
+      "role": "BE & FE Developer - Kubernetes, Pydantic, Celery, NumPy, Pandas, React, Nextjs, Apache Airflow, Apache Spark",
       "start": "06/2025",
       "end": "Now",
       "description": "Intelligent trading tool that unifies symbol mapping across brokers, streamlining trading workflow with AI-powered automation"
     },
     {
       "name": "Yobimori",
-      "role": "BE, FE, Devops - AWS, Golang, React",
+      "role": "Fullstack Developer - AWS, Golang, React, FLutter, IoT Protocol",
       "start": "07/2025",
       "end": "Now",
       "description": "A mutual aid service that protects precious lives and families from marine accidents"
@@ -127,7 +127,7 @@
     },
     {
       "name": "SongPhuongFood",
-      "role": "BE & FE Developer - PHP",
+      "role": "BE & FE Developer - PHP, Html, CSS, Soft UI Dashboard PRO",
       "start": "08/2023",
       "end": "10/2023",
       "description": "Ecommerce web site, the website is built using pure PHP and Soft UI Dashboard PRO"
