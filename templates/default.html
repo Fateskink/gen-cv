@@ -123,13 +123,42 @@
     color: #333;
   }
 
-  .entry-subtitle {
+  .entry-label {
     color: #444;
     margin-top: 1px;
   }
 
+  .entry-label .label {
+    font-weight: bold;
+    color: #333;
+  }
+
+  .entry-role {
+    margin-top: 1px;
+    color: #222;
+  }
+
+  .entry-techstack {
+    margin-top: 1px;
+    color: #222;
+  }
+
+  .entry-highlights {
+    margin-top: 1px;
+    color: #222;
+  }
+
+  .entry-highlights ul {
+    margin: 0;
+    padding-left: 16px;
+  }
+
+  .entry-highlights li {
+    margin-bottom: 1px;
+  }
+
   .entry-description {
-    margin-top: 2px;
+    margin-top: 1px;
     color: #222;
   }
 
@@ -222,8 +251,13 @@
         <span class="entry-name">{{ work.company }}</span>
         <span class="entry-dates">{{ work.start }} - {{ work.end }}</span>
       </div>
-      <div class="entry-subtitle">{{ work.role }}</div>
-      <div class="entry-description">{{ work.description }}</div>
+      <div class="entry-role"><span class="label">Role:</span> {{ work.role }}</div>
+      {% if work.techstack %}
+      <div class="entry-techstack"><span class="label">Techstack:</span> {{ work.techstack }}</div>
+      {% endif %}
+      {% if work.highlights %}
+      <div class="entry-highlights"><span class="label">Contribute:</span> {{ work.highlights|safe }}</div>
+      {% endif %}
     </div>
     {% endfor %}
   </div>
@@ -250,8 +284,16 @@
         <span class="entry-name">{{ project.name }}</span>
         <span class="entry-dates">{{ project.start }} - {{ project.end }}</span>
       </div>
-      <div class="entry-subtitle">{{ project.role }}</div>
+      <div class="entry-role"><span class="label">Role:</span> {{ project.role }}</div>
+      {% if project.techstack %}
+      <div class="entry-techstack"><span class="label">Techstack:</span> {{ project.techstack }}</div>
+      {% endif %}
+      {% if project.highlights %}
+      <div class="entry-highlights"><span class="label">Contribute:</span> {{ project.highlights|safe }}</div>
+      {% endif %}
+      {% if project.description %}
       <div class="entry-description">{{ project.description }}</div>
+      {% endif %}
     </div>
     {% endfor %}
   </div>

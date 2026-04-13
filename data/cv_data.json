@@ -20,9 +20,11 @@
     {
       "company": "Behemoth co.ltd",
       "role": "Backend & Frontend Developer",
+      "techstack": null,
       "start": "8/2022",
       "end": "Now",
-      "description": "I wear multiple hats as a developer, driving impact across both backend and frontend architectures."
+      "description": "I wear multiple hats as a developer, driving impact across both backend and frontend architectures.",
+      "highlights": "<ul><li>Contributed to <strong>large-scale projects</strong> across different domains</li><li>Designed and implemented <strong>backend APIs</strong> handling millions of data records daily</li><li>Collaborated with <strong>cross-functional teams</strong> to ship features end-to-end</li></ul>"
     }
   ],
   "skills": [
@@ -51,93 +53,119 @@
     {
       "name": "Mei-wa",
       "role": "BE & FE Developer",
+      "techstack": "Ruby on Rails, React",
       "start": "12/2025",
       "end": "Now",
-      "description": "A social welfare management platform designed to support elderly and disabled individuals within the community efficiently and transparently (Ruby on Rails, React)"
+      "highlights": null,
+      "description": "A social welfare management platform designed to support elderly and disabled individuals within the community efficiently and transparently."
     },
     {
       "name": "Bottos",
-      "role": "BE & FE Developer - Golang, Vuejs, Line",
+      "role": "BE & FE Developer",
+      "techstack": "Golang, Vue.js, LINE",
       "start": "12/2025",
       "end": "Now",
-      "description": "A LINE LIFF-powered web app that lets customers book seats, check in, and access co-working café services directly within LINE chat"
+      "highlights": null,
+      "description": "A LINE LIFF-powered web app that lets customers book seats, check in, and access co-working café services directly within LINE chat."
     },
     {
       "name": "Smart Invoice",
-      "role": "BE & FE Developer - Ruby on Rails, React",
+      "role": "BE & FE Developer",
+      "techstack": "Ruby on Rails, React",
+      "highlights": "Deployed <strong>GraphQL API</strong> system and implemented CSV data import job logic.",
       "start": "09/2025",
       "end": "Now",
-      "description": "An electronic invoicing management platform that enables businesses to create, store, and track invoices online quickly, accurately, and in compliance with regulations"
+      "description": "An electronic invoicing management platform that enables businesses to create, store, and track invoices online quickly, accurately, and in compliance with regulations."
     },
     {
       "name": "AI FinanceHub",
-      "role": "BE & FE Developer - Kubernetes, Pydantic, Celery, NumPy, Pandas, React, Nextjs, Apache Airflow, Apache Spark",
+      "role": "BE & FE Developer",
+      "techstack": "Kubernetes, Pydantic, Celery, NumPy, Pandas, React, Next.js, Apache Airflow, Apache Spark",
       "start": "06/2025",
       "end": "Now",
-      "description": "Intelligent trading tool that unifies symbol mapping across brokers, streamlining trading workflow with AI-powered automation"
+      "highlights": null,
+      "description": "Intelligent trading tool that unifies symbol mapping across brokers, streamlining trading workflow with AI-powered automation."
     },
     {
       "name": "Yobimori",
-      "role": "Fullstack Developer - AWS, Golang, React, FLutter, IoT Protocol",
+      "role": "Fullstack Developer",
+      "techstack": "AWS, Golang, React, Flutter, IoT Protocol",
       "start": "07/2025",
       "end": "Now",
-      "description": "A mutual aid service that protects precious lives and families from marine accidents"
+      "highlights": null,
+      "description": "A mutual aid service that protects precious lives and families from marine accidents."
     },
     {
       "name": "Vibico System",
-      "role": "BE & FE Developer - Golang, Vuejs, rGPC",
+      "role": "BE & FE Developer",
+      "techstack": "Golang, Vue.js, gRPC",
       "start": "01/2025",
       "end": "Now",
-      "description": "A premier website dedicated to organizing professional billiards tournaments"
+      "highlights": null,
+      "description": "A premier website dedicated to organizing professional billiards tournaments."
     },
     {
       "name": "Redaiku",
-      "role": "BE & FE Developer - Golang, Vuejs, Flutter",
+      "role": "BE & FE Developer",
+      "techstack": "Golang, Vue.js, Flutter",
+      "highlights": "Built <strong>REST API</strong> system and implemented <strong>async workers</strong> for real-time notifications reaching millions of users.",
       "start": "07/2024",
       "end": "04/2025",
-      "description": "This is a side job matching service specialized for the construction industry that connects workers looking for work with clients looking for laborers"
+      "description": "A side job matching service specialized for the construction industry that connects workers looking for work with clients looking for laborers."
     },
     {
       "name": "Tence",
-      "role": "BE & FE Developer - Ruby on Rails, Vuejs",
+      "role": "BE & FE Developer",
+      "techstack": "Ruby on Rails, Vue.js",
+      "highlights": "Designed and built <strong>GraphQL API</strong> system with <strong>Sidekiq jobs</strong> for asynchronous data migration from legacy database to new structure with hundreds of millions of records.",
       "start": "05/2023",
       "end": "02/2026",
-      "description": "Tence is a high performance data processing system designed for fire protection management"
+      "description": "A high-performance data processing system designed for fire protection management."
     },
     {
       "name": "Eco Crawler",
-      "role": "BE Developer - Python - Scrapy, Playwright, Selenium",
+      "role": "BE Developer",
+      "techstack": "Python, Scrapy, Playwright, Selenium",
       "start": "12/2023",
       "end": "04/2024",
-      "description": "Crawl trading data from domestic and foreign news sites"
+      "highlights": null,
+      "description": "Crawled trading data from domestic and foreign news sites."
     },
     {
       "name": "Posiwill",
-      "role": "BE & FE Developer - PHP Laravel, Vuejs",
+      "role": "BE & FE Developer",
+      "techstack": "PHP Laravel, Vue.js",
       "start": "05/2023",
       "end": "11/2023",
-      "description": "A administration page, an important part of a website system developed towards microservices"
+      "highlights": null,
+      "description": "An administration page, an important part of a website system developed towards microservices."
     },
     {
       "name": "All In One",
-      "role": "BE & FE Developer - Ruby on Rails, Vuejs, Flutter",
+      "role": "BE & FE Developer",
+      "techstack": "Ruby on Rails, Vue.js, Flutter",
+      "highlights": "Participated in designing and building a <strong>GraphQL API</strong> system for managing internal company projects and resources.",
       "start": "08/2023",
       "end": "12/2023",
-      "description": "Management website, developed according to the Jira Atlassian model. Thirst party service: Slack api, github api. Crawling data from Jira"
+      "description": "Management website developed according to the Jira Atlassian model. Integrated third-party services: Slack API, GitHub API, and data crawling from Jira."
     },
     {
       "name": "SongPhuongFood",
-      "role": "BE & FE Developer - PHP, Html, CSS, Soft UI Dashboard PRO",
+      "role": "BE & FE Developer",
+      "techstack": "PHP, HTML, CSS, Soft UI Dashboard",
       "start": "08/2023",
       "end": "10/2023",
-      "description": "Ecommerce web site, the website is built using pure PHP and Soft UI Dashboard PRO"
+      "highlights": null,
+      "description": "E-commerce website built using pure PHP and Soft UI Dashboard PRO."
     },
     {
       "name": "UnicornCart",
-      "role": "BE Developer - Ruby on Rails, Vuejs, Nuxt",
+      "role": "BE Developer",
+      "techstack": "Ruby on Rails, Vue.js, Nuxt",
+      "highlights": "Contributed to building <strong>GraphQL API</strong> system and integrated payment methods with <strong>PayJP</strong> and <strong>GMO</strong>.",
       "start": "08/2022",
       "end": "06/2023",
-      "description": "UnicornCart is a comprehensive order management platform with a landing page feature. Users can create multiple domains for different customers and manage product listings on each landing page. The platform also supports various shipping carriers, product restocking, and multiple payment gateways including PayJP, PayPal, and GMO."
+      "description": "A comprehensive order management platform with a landing page feature. Users can create multiple domains for different customers and manage product listings on each landing page. The platform also supports various shipping carriers, product restocking, and multiple payment gateways including PayJP, PayPal, and GMO."
     }
   ]
 }
