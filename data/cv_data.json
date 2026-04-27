@@ -56,7 +56,7 @@
       "techstack": "Ruby on Rails, React",
       "start": "12/2025",
       "end": "Now",
-      "highlights": null,
+      "highlights": "Developed <strong>REST APIs</strong> and user interface",
       "description": "A social welfare management platform designed to support elderly and disabled individuals within the community efficiently and transparently."
     },
     {
@@ -65,7 +65,7 @@
       "techstack": "Golang, Vue.js, LINE",
       "start": "12/2025",
       "end": "Now",
-      "highlights": null,
+      "highlights": "Built <strong>REST APIs</strong> and UI, integrated <strong>Stripe</strong> payment, and implemented <strong>real-time</strong> UI update features.",
       "description": "A LINE LIFF-powered web app that lets customers book seats, check in, and access co-working café services directly within LINE chat."
     },
     {
@@ -83,7 +83,7 @@
       "techstack": "Kubernetes, Pydantic, Celery, NumPy, Pandas, React, Next.js, Apache Airflow, Apache Spark",
       "start": "06/2025",
       "end": "Now",
-      "highlights": null,
+      "highlights": "Built <strong>APIs</strong> and UI, developed data management system, and implemented <strong>backfill/backtest</strong> pipelines for trading strategies.",
       "description": "Intelligent trading tool that unifies symbol mapping across brokers, streamlining trading workflow with AI-powered automation."
     },
     {
@@ -92,7 +92,7 @@
       "techstack": "AWS, Golang, React, Flutter, IoT Protocol",
       "start": "07/2025",
       "end": "Now",
-      "highlights": null,
+      "highlights": "Maintained and extended <strong>microservices</strong> architecture, developed APIs, mobile app, and managed deployments with <strong>AWS</strong> monitoring.",
       "description": "A mutual aid service that protects precious lives and families from marine accidents."
     },
     {
@@ -101,7 +101,7 @@
       "techstack": "Golang, Vue.js, gRPC",
       "start": "01/2025",
       "end": "Now",
-      "highlights": null,
+      "highlights": "Developed <strong>GraphQL API</strong> system, built UI, and integrated <strong>VNPay</strong> payment via gRPC.",
       "description": "A premier website dedicated to organizing professional billiards tournaments."
     },
     {
@@ -125,10 +125,10 @@
     {
       "name": "Eco Crawler",
       "role": "BE Developer",
-      "techstack": "Python, Scrapy, Playwright, Selenium",
+      "techstack": "Python, MongoDB, Scrapy, Playwright, Selenium",
       "start": "12/2023",
       "end": "04/2024",
-      "highlights": null,
+      "highlights": "Built a <strong>web crawler</strong> system to collect, process, and store data into <strong>MongoDB</strong>.",
       "description": "Crawled trading data from domestic and foreign news sites."
     },
     {
@@ -137,7 +137,7 @@
       "techstack": "PHP Laravel, Vue.js",
       "start": "05/2023",
       "end": "11/2023",
-      "highlights": null,
+      "highlights": "Maintained and extended <strong>RESTful API</strong> system and managed SQL database.",
       "description": "An administration page, an important part of a website system developed towards microservices."
     },
     {
@@ -152,10 +152,10 @@
     {
       "name": "SongPhuongFood",
       "role": "BE & FE Developer",
-      "techstack": "PHP, HTML, CSS, Soft UI Dashboard",
+      "techstack": "PHP, SQL, HTML, CSS, Soft UI Dashboard",
       "start": "08/2023",
       "end": "10/2023",
-      "highlights": null,
+      "highlights": "Built core functions, optimized <strong>SQL</strong> queries, and developed the admin dashboard and landing page.",
       "description": "E-commerce website built using pure PHP and Soft UI Dashboard PRO."
     },
     {
